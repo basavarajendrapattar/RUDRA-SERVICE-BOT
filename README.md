@@ -2,6 +2,14 @@
 
 An enterprise, multi-organisation generative-AI customer service platform for e-commerce (customer chat, staff console, tenant-isolated API), built on `kbpipe`, a knowledge-base update and monitoring pipeline. The Python package keeps the name `kbpipe`.
 
+## Live Demo & Links
+
+- **Live App:** https://rudra-service-bot-q0po.onrender.com/
+- **Customer Chat (no login):** https://rudra-service-bot-q0po.onrender.com/chat/northwind
+- **Staff Console (read-only demo):** https://rudra-service-bot-q0po.onrender.com/console?demo=1
+- **Datasets (Google Drive):** https://drive.google.com/drive/folders/1RFpjEEylUp8daHIq-6ibr88xrSjnoIDa
+- **Docs:** [Architecture](docs/ARCHITECTURE.md) · [Deployment](docs/DEPLOYMENT.md)
+
 ## kbpipe: knowledge-base update & monitoring pipeline
 
 A production pipeline that keeps a customer-service chatbot's knowledge base up to date, safely.
