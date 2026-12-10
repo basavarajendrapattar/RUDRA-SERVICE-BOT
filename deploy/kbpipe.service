@@ -1,0 +1,19 @@
+[Unit]
+Description=Chatbot knowledge-base update pipeline
+After=network-online.target
+
+[Service]
+Type=simple
+User=kbpipe
+WorkingDirectory=/srv/kb
+Environment=KB_CONFIG=/srv/kb/config.json
+EnvironmentFile=-/etc/kbpipe/env
+ExecStart=/usr/bin/python3 -m kbpipe --json-logs run
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/srv/kb
+
+[Install]
+WantedBy=multi-user.target

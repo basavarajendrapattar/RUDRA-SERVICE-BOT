@@ -1,0 +1,17 @@
+[project]
+name = "kbpipe"
+version = "1.0.0"
+description = "Production pipeline that updates and monitors a chatbot knowledge base"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+media = ["pillow", "numpy", "opencv-python-headless", "pytesseract", "pypdf"]
+media-test = ["pytest>=7", "reportlab"]
+
+[project.scripts]
+kbpipe = "kbpipe.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

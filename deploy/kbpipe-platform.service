@@ -1,0 +1,20 @@
+[Unit]
+Description=Rudra, The Service Bot (API, web apps, worker)
+After=network-online.target
+
+[Service]
+Type=simple
+User=kbpipe
+WorkingDirectory=/srv/kb
+EnvironmentFile=-/etc/kbpipe/env
+ExecStart=/usr/bin/python3 -m kbpipe -c /srv/kb/config.json --json-logs serve --host 127.0.0.1 --port 8080
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/srv/kb
+
+[Install]
+WantedBy=multi-user.target

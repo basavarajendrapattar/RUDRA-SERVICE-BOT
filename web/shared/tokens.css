@@ -1,0 +1,23 @@
+/* Design tokens shared by the customer app and the console. Components never hard-code colour, size or radius. */
+:root {
+  --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --bg: #f6f5f1; --surface: #ffffff; --surface-2: #faf9f6; --line: #e3e0d8; --line-strong: #cfcbc0;
+  --ink: #1d1c19; --ink-2: #4a473f; --muted: #6f6b62;
+  --accent: #0e5a50; --accent-ink: #ffffff; --accent-soft: #e2efec; --accent-line: #b4d3cd;
+  --ok: #1d7448; --ok-soft: #e3f1e8; --warn: #96560a; --warn-soft: #f8ecd6; --bad: #ae2a22; --bad-soft: #f8e4e1; --info: #1d4e89; --info-soft: #e3ecf7;
+  --focus: #1d4e89;
+  --r-sm: 4px; --r: 6px; --r-lg: 10px;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --fs-xs: 12px; --fs-sm: 13px; --fs: 14px; --fs-lg: 16px; --fs-xl: 20px; --fs-2xl: 26px;
+  --shadow: 0 1px 2px rgba(29, 28, 25, .06), 0 4px 16px rgba(29, 28, 25, .06);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141412; --surface: #1d1c19; --surface-2: #232220; --line: #33312c; --line-strong: #46433b;
+    --ink: #efede6; --ink-2: #cfccc2; --muted: #9a968b;
+    --accent: #5cc0af; --accent-ink: #0b211d; --accent-soft: #17302c; --accent-line: #285a52;
+    --ok: #62c28b; --ok-soft: #14291d; --warn: #e0a24d; --warn-soft: #302211; --bad: #ef8a82; --bad-soft: #35191a; --info: #86b4ee; --info-soft: #14233a;
+    --focus: #86b4ee; --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 16px rgba(0, 0, 0, .35);
+  }
+}
